@@ -1,6 +1,32 @@
 {
  "notices": [
   {
+   "id": "2026-12-v160",
+   "date": "2026-12-29",
+   "title": {
+    "en": "1.6: Juseyo on your Home Screen 📲",
+    "ja": "1.6:ホーム画面にJuseyo 📲",
+    "zh-Hant": "1.6:把 Juseyo 放上主畫面 📲",
+    "es": "1.6: Juseyo en tu pantalla de inicio 📲",
+    "pt-BR": "1.6: Juseyo na sua Tela de Início 📲",
+    "id": "1.6: Juseyo di Layar Utama 📲",
+    "ms": "1.6: Juseyo di Skrin Utama 📲",
+    "th": "1.6: Juseyo บนหน้าจอโฮม 📲",
+    "vi": "1.6: Juseyo trên Màn hình chính 📲"
+   },
+   "body": {
+    "en": "New widget: the days left until your Korea trip and one Korean phrase a day, right on your Home Screen or Lock Screen. To add it, press and hold the Home Screen, tap Edit, then Add Widget, and search for Juseyo.",
+    "ja": "新しいウィジェット:韓国旅行までの日数と、毎日ひとつの韓国語フレーズをホーム画面やロック画面に表示できます。追加するには、ホーム画面を長押し →「編集」→「ウィジェットを追加」→ Juseyo を検索してください。",
+    "zh-Hant": "新小工具:距離韓國旅行的天數,加上每天一句韓語,直接顯示在主畫面或鎖定畫面。加入方式:長按主畫面,點「編輯」→「加入小工具」,搜尋 Juseyo。",
+    "es": "Nuevo widget: los días que faltan para tu viaje a Corea y una frase en coreano al día, en tu pantalla de inicio o pantalla bloqueada. Para agregarlo, mantén presionada la pantalla de inicio, toca Editar, luego Agregar widget y busca Juseyo.",
+    "pt-BR": "Novo widget: os dias que faltam para sua viagem à Coreia e uma frase em coreano por dia, direto na Tela de Início ou na Tela Bloqueada. Para adicionar, toque e segure a Tela de Início, toque em Editar, depois em Adicionar Widget e busque Juseyo.",
+    "id": "Widget baru: hitung mundur ke perjalanan Korea-mu dan satu frasa Korea setiap hari, langsung di Layar Utama atau Layar Terkunci. Cara menambahkan: tekan lama Layar Utama, ketuk Edit, lalu Tambah Widget, dan cari Juseyo.",
+    "ms": "Widget baharu: kiraan hari ke percutian Korea anda dan satu frasa Korea setiap hari, terus di Skrin Utama atau Skrin Kunci. Cara menambah: tekan lama Skrin Utama, ketik Edit, kemudian Tambah Widget, dan cari Juseyo.",
+    "th": "วิดเจ็ตใหม่: จำนวนวันที่เหลือก่อนทริปเกาหลี และวลีเกาหลีวันละหนึ่งวลี บนหน้าจอโฮมหรือหน้าจอล็อก วิธีเพิ่ม: แตะหน้าจอโฮมค้างไว้ แตะแก้ไข แล้วแตะเพิ่มวิดเจ็ต จากนั้นค้นหา Juseyo",
+    "vi": "Tiện ích mới: số ngày còn lại đến chuyến đi Hàn Quốc và mỗi ngày một câu tiếng Hàn, ngay trên Màn hình chính hoặc Màn hình khóa. Cách thêm: chạm và giữ Màn hình chính, chạm Sửa, rồi Thêm tiện ích và tìm Juseyo."
+   }
+  },
+  {
    "id": "2026-11-v150",
    "date": "2026-11-17",
    "title": {
